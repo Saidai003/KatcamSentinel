@@ -19,7 +19,6 @@ export const metadata: Metadata = {
   title: 'Camera Sentinel',
   description: 'Centralized watchdog software for security cameras.',
 };
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -27,7 +26,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
-      <body className={cn('antialiased font-body', fontInter.variable, fontSpaceGrotesk.variable)}>
+      <body className={cn('antialiased', fontInter.variable, fontSpaceGrotesk.variable)}>
         {children}
         <Toaster />
       </body>
